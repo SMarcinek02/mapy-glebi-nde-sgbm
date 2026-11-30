@@ -1,0 +1,18 @@
+# środowisko
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# lokalne ścieżki każdej osoby
+config_local.py
+
+# dane (duże, pobierane osobno)
+data/*
+!data/README.md
+
+# wyniki: commitujemy tylko wykresy i tabele
+outputs/*
+!outputs/figures/
+!outputs/tables/
