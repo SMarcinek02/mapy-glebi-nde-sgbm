@@ -1,5 +1,3 @@
-# Testowane na Pythonie 3.12 (zalecany - open3d 0.19 nie ma wersji dla 3.13)
-# Wersje opencv/numpy/scipy/pyyaml jak w repozytorium prowadzącego (kubakolecki/NDE)
 opencv-python==4.12.0.88
 numpy==2.2.6
 scipy==1.16.3
